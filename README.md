@@ -36,7 +36,7 @@ You should use it because:
 - It is **fast** (see the [benchmarks](#benchmarks) below for more details)
 - It uses **little memory** (there are zero allocations after the setup when the input does not contain links)
 - It is **thread-safe** (instances are immutable after construction, so a single instance can be shared across the whole application)
-- It has **only one dependency** (to [Microsoft.SourceLink.GitHub](https://www.nuget.org/packages/microsoft.sourcelink.github/), which is only a build-time dependency)
+- It has **no dependencies** (except for the usual .NET SDK and runtime)
 - It **provides an interface** so that it can be used via dependency injection
 
 However, there are also some limitations:
