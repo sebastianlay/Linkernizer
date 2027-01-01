@@ -57,7 +57,7 @@ You can find more information on [https://www.nuget.org/packages/Linkernizer](ht
 ## Benchmarks
 
 The benchmarks compare the following libraries in their default configuration:
-- [Linkernizer](https://github.com/sebastianlay/Linkernizer) (2.0.0)
+- [Linkernizer](https://github.com/sebastianlay/Linkernizer) (2.0.1)
 - [AutoLink](https://github.com/mganss/AutoLink) (2.0.5)
 - [TextHelper](https://github.com/tylermercier/TextHelper) (0.2.0)
 
