@@ -19,7 +19,7 @@ internal static class Values
 }
 
 /// <summary>
-/// The benchmarks for Linkernizer (2026) (https://github.com/sebastianlay/linkernizer).
+/// The benchmarks for Linkernizer (2027) (https://github.com/sebastianlay/linkernizer).
 /// </summary>
 public class LinkernizerBenchmarks
 {
